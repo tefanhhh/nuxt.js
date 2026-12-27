@@ -30,7 +30,7 @@
     "optimize-css-assets-webpack-plugin": "^5.0.8",
     "pify": "^5.0.0",
     "pnp-webpack-plugin": "^1.7.0",
-    "postcss": "^7.0.32",
+    "postcss": "^8.5.23",
     "postcss-import": "^12.0.1",
     "postcss-import-resolver": "^2.0.0",
     "postcss-loader": "^3.0.0",
@@ -50,7 +50,7 @@
     "watchpack": "^2.4.0",
     "webpack": "^4.46.0",
     "webpack-bundle-analyzer": "^4.6.1",
-    "webpack-dev-middleware": "^5.3.3",
+    "webpack-dev-middleware": "^7.4.6",
     "webpack-hot-middleware": "^2.25.2",
     "webpack-node-externals": "^3.0.0",
     "webpackbar": "^5.0.2"
